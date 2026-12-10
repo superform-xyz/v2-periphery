@@ -1,0 +1,22 @@
+{
+  "chain_id": "4663",
+  "environment": "prod",
+  "generated_at": "2026-12-09T16:50:16.770573+00:00",
+  "superbank_address": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+  "hooks": {
+    "0x60bdaCb1336805C698299240269ce1243b523Ddb": {
+      "names": [
+        "AcrossSendFundsAndExecuteOnDstHookV2"
+      ],
+      "root": "0x662da28cb345da6590dc521d0aafdb91e98781656de0be0b096db378a9474369",
+      "total_leaves": 10
+    },
+    "0x0FAFA7460881C154c14D029154462DC05BaF9099": {
+      "names": [
+        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2"
+      ],
+      "root": "0x0a8ce4d1649afe7620ec36e1d389e3e28c7bdc8dbf02d59d6e660e0596415681",
+      "total_leaves": 10
+    }
+  }
+}

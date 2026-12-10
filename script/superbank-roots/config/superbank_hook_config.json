@@ -501,6 +501,50 @@
                     "type": "zero_address"
                 }
             ]
+        },
+        "AcrossSendFundsAndExecuteOnDstHookV2": {
+            "_comment": "Redeployed Across hook (v2-core #1058): inspect() returns recipient, inputToken, outputToken only (exclusiveRelayer no longer leaf-pinned). outputToken additionalAddresses: Base USDC, Base WETH, Base cbBTC",
+            "args": [
+                {
+                    "name": "recipient",
+                    "type": "superbank"
+                },
+                {
+                    "name": "inputToken",
+                    "type": "token"
+                },
+                {
+                    "name": "outputToken",
+                    "type": "token",
+                    "additionalAddresses": [
+                        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+                        "0x4200000000000000000000000000000000000006",
+                        "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+                    ]
+                }
+            ]
+        },
+        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": {
+            "_comment": "Redeployed Across hook (v2-core #1058): inspect() returns recipient, inputToken, outputToken only (exclusiveRelayer no longer leaf-pinned). outputToken additionalAddresses: Base USDC, Base WETH, Base cbBTC",
+            "args": [
+                {
+                    "name": "recipient",
+                    "type": "superbank"
+                },
+                {
+                    "name": "inputToken",
+                    "type": "token"
+                },
+                {
+                    "name": "outputToken",
+                    "type": "token",
+                    "additionalAddresses": [
+                        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+                        "0x4200000000000000000000000000000000000006",
+                        "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+                    ]
+                }
+            ]
         }
     }
 }

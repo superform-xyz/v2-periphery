@@ -551,6 +551,66 @@
                     "up"
                 ]
             }
+        ],
+        "4663": [
+            {
+                "symbol": "USDC",
+                "address": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF",
+                "category": "stablecoin",
+                "tags": [
+                    "erc20",
+                    "usdc"
+                ]
+            },
+            {
+                "symbol": "USDG",
+                "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+                "category": "stablecoin",
+                "tags": [
+                    "erc20",
+                    "usdg"
+                ]
+            }
+        ],
+        "56": [
+            {
+                "symbol": "USDC",
+                "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+                "category": "stablecoin",
+                "tags": [
+                    "erc20",
+                    "usdc"
+                ]
+            },
+            {
+                "symbol": "UP",
+                "address": "0x5b2193fDc451C1f847bE09CA9d13A4Bf60f8c86B",
+                "category": "token",
+                "tags": [
+                    "erc20",
+                    "up"
+                ]
+            }
+        ],
+        "5042": [
+            {
+                "symbol": "USDC",
+                "address": "0x3600000000000000000000000000000000000000",
+                "category": "stablecoin",
+                "tags": [
+                    "erc20",
+                    "usdc"
+                ]
+            },
+            {
+                "symbol": "UP",
+                "address": "0xA85abEf37c7e812ACA761b2BEC62fFF7f3728F1E",
+                "category": "token",
+                "tags": [
+                    "erc20",
+                    "up"
+                ]
+            }
         ]
     },
     "yieldSources": {
