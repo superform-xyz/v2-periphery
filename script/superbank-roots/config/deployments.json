@@ -94,11 +94,11 @@
                         "AaveV4SupplyHook": "0xA0b59C9Df3318a8A905540c35a1ea53A82B7E030",
                         "AaveV4WithdrawHook": "0xCdD698531DC2B40340Fa918604d9ef890D1F40D7",
                         "AcrossSendFundsAndExecuteOnDstHook": "0xeA1b9ab11EC33F40fB36548cad1032DA9293c5f3",
-                        "AcrossSendFundsAndExecuteOnDstHookV2": "0xE973a9D41702Eeac865bA5c8139C66De18E57ae8",
+                        "AcrossSendFundsAndExecuteOnDstHookV2": "0x357D4080fd4b18018caaec65eE2b9a4eacaE4C88",
                         "AcrossV3Adapter": "0x4dC34c4Eb23973F3551526C2AFE8ffb7f70F0fD7",
                         "AcrossV3AdapterV2": "0xBe99080142d797e188B2B0fa8fBACE3f1e1771e5",
                         "ApproveAndAcrossSendFundsAndExecuteOnDstHook": "0xDeF02397EDBF7D0Da1E10fE297362c3aDf358fA1",
-                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0xe1F5b4e555a194e398225a1d7d0Fb4489Ceb78c9",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x38C1fA40015FCBb8AFF48CfA72551075c3c80038",
                         "ApproveAndCCTPSendHook": "0x8aC95e8c40ce2C6D80Fc79e719bC1aca5c2Bf837",
                         "ApproveAndDeposit4626VaultHook": "0xF37535D96712FBaEf6D868e721E7b987ad1E6A86",
                         "ApproveAndDeposit5115VaultHook": "0x44c7a40f05771FdAEAee61f36902D95cbf593988",
@@ -228,11 +228,11 @@
                 "8453": {
                     "contracts": {
                         "AcrossSendFundsAndExecuteOnDstHook": "0xF583a7826Da0917a8d45eC4457d45D26D251B152",
-                        "AcrossSendFundsAndExecuteOnDstHookV2": "0x9E216BBbD6f4306ab906b7ec02E24849FbcD167C",
+                        "AcrossSendFundsAndExecuteOnDstHookV2": "0x02b9cdAd0618A24F24673dE45Ac26bec46cB6660",
                         "AcrossV3Adapter": "0x59d557E862E11c2Ac55Af11c4E0458f66bAb1BeA",
                         "AcrossV3AdapterV2": "0x6B4598D0Ac5431479f60FAB912253AEE8af9CCCC",
                         "ApproveAndAcrossSendFundsAndExecuteOnDstHook": "0x3170e72b2F8Ea2a7028374B051C5D443F5bcA91a",
-                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x1E639A13D852c02Ac7b7C3F06BC14699C0943b06",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x3afB1353c614eeC79bd6457518Fc7b07A5759F78",
                         "ApproveAndCCTPSendHook": "0x8aC95e8c40ce2C6D80Fc79e719bC1aca5c2Bf837",
                         "ApproveAndDeposit4626VaultHook": "0xF37535D96712FBaEf6D868e721E7b987ad1E6A86",
                         "ApproveAndDeposit5115VaultHook": "0x44c7a40f05771FdAEAee61f36902D95cbf593988",
@@ -363,11 +363,11 @@
                 "999": {
                     "contracts": {
                         "AcrossSendFundsAndExecuteOnDstHook": "0xc5147702Cfd4d8ab5F028e57B30253460583b54d",
-                        "AcrossSendFundsAndExecuteOnDstHookV2": "0xDEa7a9c5fd5dd86aB1789529928166Cec29Fa9b6",
+                        "AcrossSendFundsAndExecuteOnDstHookV2": "0xC8D27842e62465488581881a3Ee1aF7d695C7002",
                         "AcrossV3Adapter": "0x381D5EA470D13ceb51e5dFDd2A28a03b15d4F054",
                         "AcrossV3AdapterV2": "0x0822f965097666Ea26f80754F336cEa7f142f8fc",
                         "ApproveAndAcrossSendFundsAndExecuteOnDstHook": "0x8643A93724F97b60D3d5d64cb44d0F3e012e2CDe",
-                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x08a2e491C92Fe2A74cbE5e4072679c03a01a3CF2",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x0924Ab16095A41ae9402cf2898CbE415CBc1aD97",
                         "ApproveAndCCTPSendHook": "0x8aC95e8c40ce2C6D80Fc79e719bC1aca5c2Bf837",
                         "ApproveAndDeposit4626VaultHook": "0xF37535D96712FBaEf6D868e721E7b987ad1E6A86",
                         "ApproveAndDeposit5115VaultHook": "0x44c7a40f05771FdAEAee61f36902D95cbf593988",
@@ -482,6 +482,26 @@
                     },
                     "counter": 0,
                     "vnet_id": ""
+                },
+                "4663": {
+                    "contracts": {
+                        "AcrossSendFundsAndExecuteOnDstHook": "0xf2D69C07B4729A2Af541C3387edaa9FA2DF9650b",
+                        "AcrossSendFundsAndExecuteOnDstHookV2": "0x60bdaCb1336805C698299240269ce1243b523Ddb",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHook": "0x91C5bf1B80465c7E86EB624d5DC84c75201afdAC",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x0FAFA7460881C154c14D029154462DC05BaF9099"
+                    }
+                },
+                "56": {
+                    "contracts": {
+                        "AcrossSendFundsAndExecuteOnDstHookV2": "0x2c695b12d029f687e84bd9dA237F23Be44e10093",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0xF7A24BDE0D0b63f4dDD3f7a59258e9b422CF5CF6"
+                    }
+                },
+                "5042": {
+                    "contracts": {
+                        "AcrossSendFundsAndExecuteOnDstHookV2": "0x2D6e9d7E91f68d7f2a8bbF232802852cB654d6f9",
+                        "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2": "0x59cfb64C9324799bbac6B99b0f9Cb11Ddc77ebCd"
+                    }
                 }
             },
             "updated_at": "2026-06-23T06:40:38Z"
