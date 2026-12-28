@@ -1,0 +1,186 @@
+{
+  "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+  "hook_names": [
+    "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2"
+  ],
+  "root": "0x0a8ce4d1649afe7620ec36e1d389e3e28c7bdc8dbf02d59d6e660e0596415681",
+  "total_leaves": 10,
+  "leaves": [
+    {
+      "index": 0,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "outputToken": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d155fc5360d0400a0fd4f2af552add042d716f1d168cbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "leaf_hash": "0x024942c3c1c531af0d848f252b8c0bd17a2f3f0361d586f09d17dcda691168e5",
+      "proof": [
+        "0x0cd14191b96c441b1cf6073e5cc9846e25d159369002d5339feaf1c0ede15511",
+        "0x3158e9508c2cdabb3407e61795657d1c4c10211936c5989936a12baf68b0fdbe",
+        "0xfeabd25fe47d0aa6cd57f6a0e1a2f4675a775ad9b462fc5765d0c433fe862382",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 1,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF",
+        "outputToken": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d153884564ba51b349e7661c7e28ad947dee327fedfcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "leaf_hash": "0x0cd14191b96c441b1cf6073e5cc9846e25d159369002d5339feaf1c0ede15511",
+      "proof": [
+        "0x024942c3c1c531af0d848f252b8c0bd17a2f3f0361d586f09d17dcda691168e5",
+        "0x3158e9508c2cdabb3407e61795657d1c4c10211936c5989936a12baf68b0fdbe",
+        "0xfeabd25fe47d0aa6cd57f6a0e1a2f4675a775ad9b462fc5765d0c433fe862382",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 2,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF",
+        "outputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d153884564ba51b349e7661c7e28ad947dee327fedf3884564ba51b349e7661c7e28ad947dee327fedf",
+      "leaf_hash": "0x1030f38fb1c0290877b7bca8ac49323ed777125cdaf8502cce5ac6207fe271fc",
+      "proof": [
+        "0x326970dc8e67a1a172357de54f9f4a4d47626c83ad5321b7bce90c698c355c20",
+        "0xd5e033a78217658cbdf2a03df228772834f7a959452cc2c1c335414ed9c3a341",
+        "0xfeabd25fe47d0aa6cd57f6a0e1a2f4675a775ad9b462fc5765d0c433fe862382",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 3,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF",
+        "outputToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d153884564ba51b349e7661c7e28ad947dee327fedf833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "leaf_hash": "0x326970dc8e67a1a172357de54f9f4a4d47626c83ad5321b7bce90c698c355c20",
+      "proof": [
+        "0x1030f38fb1c0290877b7bca8ac49323ed777125cdaf8502cce5ac6207fe271fc",
+        "0xd5e033a78217658cbdf2a03df228772834f7a959452cc2c1c335414ed9c3a341",
+        "0xfeabd25fe47d0aa6cd57f6a0e1a2f4675a775ad9b462fc5765d0c433fe862382",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 4,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "outputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d155fc5360d0400a0fd4f2af552add042d716f1d1685fc5360d0400a0fd4f2af552add042d716f1d168",
+      "leaf_hash": "0x6c8b94f3cc91d342dcf76c3bd28dc26f8a9c1f36699ccbc2b5fb5900db64175f",
+      "proof": [
+        "0x7fe62f3bb1f3a8b58dfb4d7adc6d84cab23818fc189d8c8d58712d887aef1e8b",
+        "0x34b29069b238f4e79e37c45d75053ede811341238d9972fe41d057a811836bf4",
+        "0x8160303f37bbadfaf8c8e450348a91d58f131ee004196a914ab12c37bf71d81d",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 5,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "outputToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d155fc5360d0400a0fd4f2af552add042d716f1d168833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "leaf_hash": "0x7fe62f3bb1f3a8b58dfb4d7adc6d84cab23818fc189d8c8d58712d887aef1e8b",
+      "proof": [
+        "0x6c8b94f3cc91d342dcf76c3bd28dc26f8a9c1f36699ccbc2b5fb5900db64175f",
+        "0x34b29069b238f4e79e37c45d75053ede811341238d9972fe41d057a811836bf4",
+        "0x8160303f37bbadfaf8c8e450348a91d58f131ee004196a914ab12c37bf71d81d",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 6,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "outputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d155fc5360d0400a0fd4f2af552add042d716f1d1683884564ba51b349e7661c7e28ad947dee327fedf",
+      "leaf_hash": "0x96d5b92de88b612de59cd7000f3d1198be6fa1e72b92b23ce00333577a4edcf2",
+      "proof": [
+        "0xbd91841d5253b423b49e4e60d15d2032db6685b9e2637cacdce25662f2104174",
+        "0xde3d90d0bb2680e2a6dd6155acf59bafd1789e4f0ceebd966c07d18ed04e1557",
+        "0x8160303f37bbadfaf8c8e450348a91d58f131ee004196a914ab12c37bf71d81d",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 7,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF",
+        "outputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d153884564ba51b349e7661c7e28ad947dee327fedf5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "leaf_hash": "0xbd91841d5253b423b49e4e60d15d2032db6685b9e2637cacdce25662f2104174",
+      "proof": [
+        "0x96d5b92de88b612de59cd7000f3d1198be6fa1e72b92b23ce00333577a4edcf2",
+        "0xde3d90d0bb2680e2a6dd6155acf59bafd1789e4f0ceebd966c07d18ed04e1557",
+        "0x8160303f37bbadfaf8c8e450348a91d58f131ee004196a914ab12c37bf71d81d",
+        "0x3d64ab2a50605df3fb8b29d6e63ecb1cb81fe9a1f7b748f7f30af489f0fbcafa"
+      ]
+    },
+    {
+      "index": 8,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x3884564BA51B349e7661c7e28Ad947DEE327FeDF",
+        "outputToken": "0x4200000000000000000000000000000000000006"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d153884564ba51b349e7661c7e28ad947dee327fedf4200000000000000000000000000000000000006",
+      "leaf_hash": "0xf3c9eb51058a014de1f7f1ae0edda3415b9724456d5793b0a5e9bd71ec7cc691",
+      "proof": [
+        "0xfce1fd4ac6491bb8b668f16932a2408b09378d90c7100158d3811c5fff869d58",
+        "0xa41d2c29f3331291044fb5f3d28daf7c97abb6b06be6a806c646223eed4cd2e2"
+      ]
+    },
+    {
+      "index": 9,
+      "hook_name": "ApproveAndAcrossSendFundsAndExecuteOnDstHookV2",
+      "hook_address": "0x0FAFA7460881C154c14D029154462DC05BaF9099",
+      "args": {
+        "recipient": "0x6fCc6a6A825FC14e6e56Fd14978FC6B97ACB5d15",
+        "inputToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "outputToken": "0x4200000000000000000000000000000000000006"
+      },
+      "encoded_args": "0x6fcc6a6a825fc14e6e56fd14978fc6b97acb5d155fc5360d0400a0fd4f2af552add042d716f1d1684200000000000000000000000000000000000006",
+      "leaf_hash": "0xfce1fd4ac6491bb8b668f16932a2408b09378d90c7100158d3811c5fff869d58",
+      "proof": [
+        "0xf3c9eb51058a014de1f7f1ae0edda3415b9724456d5793b0a5e9bd71ec7cc691",
+        "0xa41d2c29f3331291044fb5f3d28daf7c97abb6b06be6a806c646223eed4cd2e2"
+      ]
+    }
+  ]
+}
