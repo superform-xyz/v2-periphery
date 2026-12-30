@@ -1,12 +1,15 @@
 name: "Smart Contracts CI"
 
 permissions:
+  actions: read # to look up whether a commit already has a pull request run
   contents: write
   id-token: write
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-vnet-counter
-  cancel-in-progress: false
+  # A new push to a pull request replaces its unfinished run. Branch runs always finish, and so does the real
+  # run when the bot pushes a commit, because that commit's own run waits for approval.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' && github.actor != 'github-actions[bot]' }}
 
 env:
   OPTIMISM_RPC_URL: ${{ secrets.OPTIMISM_RPC_URL }}
@@ -38,6 +41,8 @@ on:
       - dev
 jobs:
   build:
+    outputs:
+      tested_by_pr: ${{ steps.duplicate.outputs.skip }}
     # Named runner, matching v2-core's contracts-ci.yml. The previous label set
     # [self-hosted, Linux, ARM64, arm, us-east-1, ci-v3] stopped being claimed by any runner:
     # every run from 2026-11-04 onwards sat queued, on feature branches and on dev alike, with
@@ -128,8 +133,22 @@ jobs:
           echo "## Build result" >> $GITHUB_STEP_SUMMARY
           echo "✅ Passed" >> $GITHUB_STEP_SUMMARY
 
+      # A push to feat/** with an open pull request starts two runs for the same commit. Let the pull request
+      # run do the testing. If the lookup fails, or there is no such run, the tests run here.
+      - name: "Check whether a pull request run covers this commit"
+        id: duplicate
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/feat/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/contracts-ci.yml/runs?event=pull_request&head_sha=$GITHUB_SHA" \
+            --jq '[.workflow_runs[] | select(.conclusion != "action_required" and .conclusion != "cancelled")] | length') || runs=0
+          echo "Pull request runs for this commit: $runs"
+          if [ "$runs" -gt 0 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
+
   test:
     needs: ["build"]
+    if: needs.build.outputs.tested_by_pr != 'true'
     runs-on: "SuperformCore3"
     steps:
       - name: "Check out the repo"
@@ -199,14 +218,6 @@ jobs:
       - name: "Run the tests"
         run: "make ftest-ci"
 
-      # [profile.ci] sets verbosity=4 but nothing selects that profile, so the run above reports
-      # failures with no trace at all and every diagnosis costs another push. `-vvv` prints
-      # traces for FAILING tests only, so this adds no output when things pass, and `--jobs 1`
-      # distinguishes a genuine failure from a parallel-execution artefact.
-      - name: "Re-run failures with traces"
-        if: failure()
-        run: "forge test -vvv --jobs 1 || true"
-
       - name: "Add test summary"
         run: |
           echo "## Tests result" >> $GITHUB_STEP_SUMMARY
@@ -214,6 +225,7 @@ jobs:
 
   smoke-test:
     needs: ["build"]
+    if: needs.build.outputs.tested_by_pr != 'true'
     runs-on: "SuperformCore3"
     steps:
       - name: "Check out the repo"
